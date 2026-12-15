@@ -14,3 +14,6 @@
 
 ---
 
+## Projects on 2026
+- develop AI Agent AutoWork (Faikerz)
+- develop internal AI Plugin and MCP (Faikerz)
