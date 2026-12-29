@@ -10,7 +10,7 @@
 ## Research & Study Interests
 - Quantum Information & Quantum Computing
 - Quantum Machine Learning
-- TrustWorthy ML
+- Safety AI (Trustworthy ML)
 
 ---
 
